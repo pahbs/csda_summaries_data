@@ -1,0 +1,107 @@
+date,run,vendor,collection,product,new_items,acquired_recent,acquired_older,removed,total,newest_acquired,oldest_acquired,checked
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-optical,PHR,,,,,324,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-optical,PNEO,,,,,969,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-optical,SPOT,,,,,75,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus,,,,,,2490,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-dem,DSM,,,,,122,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-dem,DTM,,,,,29,,,baseline
+2026-12-18,2026-12-18T14:10Z,Airbus,airbus-dem,PDT,,,,,51,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,Landsat8L1G,,,,,62,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,PSOrthoTile,,,,,65613,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,PSScene,,,,,11767236,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,PSScene3Band,,,,,2364505,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,PSScene4Band,,,,,3214418,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,REOrthoTile,,,,,115814,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,REScene,,,,,1452,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,Sentinel2L1C,,,,,1678,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,SkySatCollect,,,,,10004,,,baseline
+2026-12-18,2026-12-18T14:10Z,Planet,planet,SkySatScene,,,,,501880,,,baseline
+2026-12-18,2026-12-18T14:10Z,Vantor,maxar-legion,MUL,,,,,736,,,baseline
+2026-12-18,2026-12-18T14:10Z,Vantor,maxar-legion,PAN,,,,,505,,,baseline
+2026-12-18,2026-12-18T14:10Z,Vantor,maxar-legion,PSH,,,,,69,,,baseline
+2026-12-18,2026-12-18T14:10Z,Vantor,maxar-sdx,dsm,,,,,150,,,baseline
+2026-12-18,2026-12-18T14:10Z,Vantor,maxar-sdx,dtm,,,,,157,,,baseline
+2026-12-18,2026-12-18T14:10Z,PGC,pgc-earthdem,mosaic,,,,,32467,,,baseline
+2026-12-18,2026-12-18T14:10Z,PGC,pgc-earthdem,strip,,,,,278957,,,baseline
+2026-12-18,2026-12-18T14:10Z,Satellogic,satellogic,L1B,,,,,309,,,baseline
+2026-12-18,2026-12-18T14:10Z,Satellogic,satellogic,L1D,,,,,101,,,baseline
+2026-12-18,2026-12-18T14:10Z,Satellogic,satellogic,L1D_SR,,,,,784,,,baseline
+2026-12-18,2026-12-18T14:10Z,Satellogic,satellogic,l1d,,,,,66,,,baseline
+2026-12-18,2026-12-18T14:10Z,Hydrosat,hydrosat,vz-l1b,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Hydrosat,hydrosat,vz-l2,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Hydrosat,hydrosat,vz-liri-l1a,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Hydrosat,hydrosat,vz-viri-l1a,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Kuva Space,kuvaspace,L1C,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Kuva Space,kuvaspace,L2A,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,BlackSky,blacksky,,,,,,35237,,,baseline
+2026-12-18,2026-12-18T14:10Z,Pixxel,pixxel,L1C,,,,,108,,,baseline
+2026-12-18,2026-12-18T14:10Z,Pixxel,pixxel,L2A,,,,,85,,,baseline
+2026-12-18,2026-12-18T14:10Z,Wyvern,wyvern,L1B,,,,,2,,,baseline
+2026-12-18,2026-12-18T14:10Z,Orbital Sidekick,orbitalsidekick,L1B,,,,,18,,,baseline
+2026-12-18,2026-12-18T14:10Z,Orbital Sidekick,orbitalsidekick,L1C,,,,,2,,,baseline
+2026-12-18,2026-12-18T14:10Z,Orbital Sidekick,orbitalsidekick,L2A,,,,,2,,,baseline
+2026-12-18,2026-12-18T14:10Z,OroraTech,ororatech,L2-LST,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,OroraTech,ororatech,Level-1C,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,OroraTech,ororatech,active_fire_hotspots,,,,,1,,,baseline
+2026-12-18,2026-12-18T14:10Z,Muon Space,muon,gnss-r-l1,,,,,896,,,baseline
+2026-12-18,2026-12-18T14:10Z,Muon Space,muon,ocean-wind-speed-l2,,,,,601,,,baseline
+2026-12-18,2026-12-18T14:10Z,Muon Space,muon,soil-moisture-l2,,,,,651,,,baseline
+2026-12-18,2026-12-18T14:10Z,GHGSat,ghgsat,,,,,,2374,,,baseline
+2026-12-18,2026-12-18T14:10Z,Teledyne,desis,,,,,,27902,,,baseline
+2026-12-18,2026-12-18T14:10Z,ICEYE,iceye,,,,,,5697,,,baseline
+2026-12-18,2026-12-18T14:10Z,Umbra,umbra,,,,,,9691,,,baseline
+2026-12-18,2026-12-18T14:10Z,Capella,capellaspace,,,,,,6592,,,baseline
+2026-12-18,2026-12-18T14:10Z,MDA,mda,SGF,,,,,75,,,baseline
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-optical,PHR,0,0,0,0,324,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-optical,PNEO,0,0,0,0,969,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-optical,SPOT,0,0,0,0,75,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus,,0,0,0,0,2490,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-dem,DSM,0,0,0,0,122,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-dem,DTM,0,0,0,0,29,,,ok
+2026-12-19,2026-12-19T08:26Z,Airbus,airbus-dem,PDT,0,0,0,0,51,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,Landsat8L1G,0,0,0,0,62,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,PSOrthoTile,0,0,0,0,65613,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,PSScene,0,0,0,0,11767236,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,PSScene3Band,0,0,0,0,2364505,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,PSScene4Band,0,0,0,0,3214418,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,REOrthoTile,0,0,0,0,115814,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,REScene,0,0,0,0,1452,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,Sentinel2L1C,0,0,0,0,1678,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,SkySatCollect,0,0,0,0,10004,,,ok
+2026-12-19,2026-12-19T08:26Z,Planet,planet,SkySatScene,0,0,0,0,501880,,,ok
+2026-12-19,2026-12-19T08:26Z,Vantor,maxar-legion,MUL,5,0,5,0,741,2026-09-19,2026-09-07,ok
+2026-12-19,2026-12-19T08:26Z,Vantor,maxar-legion,PAN,5,0,5,0,510,2026-09-19,2026-09-07,ok
+2026-12-19,2026-12-19T08:26Z,Vantor,maxar-legion,PSH,0,0,0,0,69,,,ok
+2026-12-19,2026-12-19T08:26Z,Vantor,maxar-sdx,dsm,0,0,0,0,150,,,ok
+2026-12-19,2026-12-19T08:26Z,Vantor,maxar-sdx,dtm,0,0,0,0,157,,,ok
+2026-12-19,2026-12-19T08:26Z,PGC,pgc-earthdem,mosaic,0,0,0,0,32467,,,ok
+2026-12-19,2026-12-19T08:26Z,PGC,pgc-earthdem,strip,0,0,0,0,278957,,,ok
+2026-12-19,2026-12-19T08:26Z,Satellogic,satellogic,L1B,0,0,0,0,309,,,ok
+2026-12-19,2026-12-19T08:26Z,Satellogic,satellogic,L1D,0,0,0,0,101,,,ok
+2026-12-19,2026-12-19T08:26Z,Satellogic,satellogic,L1D_SR,0,0,0,0,784,,,ok
+2026-12-19,2026-12-19T08:26Z,Satellogic,satellogic,l1d,0,0,0,0,66,,,ok
+2026-12-19,2026-12-19T08:26Z,Hydrosat,hydrosat,vz-l1b,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Hydrosat,hydrosat,vz-l2,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Hydrosat,hydrosat,vz-liri-l1a,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Hydrosat,hydrosat,vz-viri-l1a,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Kuva Space,kuvaspace,L1C,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Kuva Space,kuvaspace,L2A,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,BlackSky,blacksky,,0,0,0,0,35237,,,ok
+2026-12-19,2026-12-19T08:26Z,Pixxel,pixxel,L1C,0,0,0,0,108,,,ok
+2026-12-19,2026-12-19T08:26Z,Pixxel,pixxel,L2A,0,0,0,0,85,,,ok
+2026-12-19,2026-12-19T08:26Z,Wyvern,wyvern,L1B,0,0,0,0,2,,,ok
+2026-12-19,2026-12-19T08:26Z,Orbital Sidekick,orbitalsidekick,L1B,0,0,0,0,18,,,ok
+2026-12-19,2026-12-19T08:26Z,Orbital Sidekick,orbitalsidekick,L1C,0,0,0,0,2,,,ok
+2026-12-19,2026-12-19T08:26Z,Orbital Sidekick,orbitalsidekick,L2A,0,0,0,0,2,,,ok
+2026-12-19,2026-12-19T08:26Z,OroraTech,ororatech,L2-LST,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,OroraTech,ororatech,Level-1C,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,OroraTech,ororatech,active_fire_hotspots,0,0,0,0,1,,,ok
+2026-12-19,2026-12-19T08:26Z,Muon Space,muon,gnss-r-l1,0,0,0,0,896,,,ok
+2026-12-19,2026-12-19T08:26Z,Muon Space,muon,ocean-wind-speed-l2,0,0,0,0,601,,,ok
+2026-12-19,2026-12-19T08:26Z,Muon Space,muon,soil-moisture-l2,0,0,0,0,651,,,ok
+2026-12-19,2026-12-19T08:26Z,GHGSat,ghgsat,,0,0,0,0,2374,,,ok
+2026-12-19,2026-12-19T08:26Z,Teledyne,desis,,0,0,0,0,27902,,,ok
+2026-12-19,2026-12-19T08:26Z,ICEYE,iceye,,12,12,0,0,5709,2026-12-17,2026-12-17,ok
+2026-12-19,2026-12-19T08:26Z,Umbra,umbra,,12,12,0,0,9703,2026-12-17,2026-12-17,ok
+2026-12-19,2026-12-19T08:26Z,Capella,capellaspace,,0,0,0,0,6592,,,ok
+2026-12-19,2026-12-19T08:26Z,MDA,mda,SGF,0,0,0,0,75,,,ok
